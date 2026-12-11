@@ -9,7 +9,7 @@ pipelines:
             - node
           script:
             # Install Joule Studio CLI
-            - npm install -g @sap/joule-work-dev-cli-early-adopters@prerelease
+            - npm install -g @sap/joule-studio-cli@2.0.4
 
             # Get SCI token, build solution, and deploy
             - |
