@@ -5,7 +5,7 @@ workflow:
 
 variables:
   NPM_REGISTRY: "https://registry.npmjs.org/"
-  JL_PACKAGE: "@sap/joule-work-dev-cli-early-adopters@prerelease"
+  JL_PACKAGE: "@sap/joule-studio-cli@2.0.4"
 
 stages:
   - setup
@@ -15,7 +15,7 @@ stages:
 
 setup-cli:
   stage: setup
-  image: node:20
+  image: node:24
   script:
     - npm install -g $JL_PACKAGE --registry $NPM_REGISTRY
     - jl version
@@ -36,7 +36,7 @@ fetch-token:
 
 build-solution:
   stage: build
-  image: node:20
+  image: node:24
   cache:
     key: jl-cli
     paths:
@@ -49,7 +49,7 @@ build-solution:
 
 deploy-solution:
   stage: deploy
-  image: node:20
+  image: node:24
   cache:
     key: jl-cli
     paths:
