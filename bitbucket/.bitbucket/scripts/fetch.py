@@ -14,6 +14,8 @@ sci_client_secret = os.environ.get("SCI_CLIENT_SECRET", "")
 errors = []
 if not sci_tenant_url:
     errors.append("SCI_TENANT_URL is required but not set")
+elif not sci_tenant_url.startswith("https://"):
+    errors.append("SCI_TENANT_URL must use HTTPS")
 if not sci_client_id:
     errors.append("SCI_CLIENT_ID is required but not set")
 if not sci_client_secret:
@@ -44,7 +46,7 @@ req = urllib.request.Request(
 )
 
 try:
-    with urllib.request.urlopen(req) as resp:
+    with urllib.request.urlopen(req, timeout=30) as resp:
         response = json.loads(resp.read())
 except urllib.error.HTTPError as e:
     # Only surface status and OAuth error fields, never the raw body which
