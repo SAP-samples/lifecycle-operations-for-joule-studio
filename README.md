@@ -51,7 +51,6 @@ The pipeline authenticates using the credentials configured in Step 1 and calls 
 |---|---|---|
 | GitHub | [github/](github/) | `.github/workflows/deploy.yml` |
 | GitLab | [gitlab/](gitlab/) | `deploy.yml` |
-| Azure DevOps | [azure/](azure/) | `deploy.yml` |
 | Bitbucket | [bitbucket/](bitbucket/) | `bitbucket-pipelines.yml` |
 
 ## Setup guides
@@ -60,7 +59,6 @@ Each provider folder contains a `SETUP.md` with end-to-end instructions covering
 
 - [GitHub Setup](github/SETUP.md)
 - [GitLab Setup](gitlab/SETUP.md)
-- [Azure DevOps Setup](azure/SETUP.md)
 - [Bitbucket Setup](bitbucket/SETUP.md)
 
 ## Authentication model
