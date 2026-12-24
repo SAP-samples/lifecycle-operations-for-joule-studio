@@ -50,7 +50,7 @@ The pipeline authenticates using the credentials configured in Step 1 and calls 
 | Provider | Folder | Pipeline file |
 |---|---|---|
 | GitHub | [github/](github/) | `.github/workflows/deploy.yml` |
-| GitLab | [gitlab/](gitlab/) | `deploy.yml` |
+| GitLab | [gitlab/](gitlab/) | `.gitlab-ci.yml` |
 | Bitbucket | [bitbucket/](bitbucket/) | `bitbucket-pipelines.yml` |
 
 ## Setup guides

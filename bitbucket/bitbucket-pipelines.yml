@@ -1,4 +1,4 @@
-image: nikolaik/python-nodejs:python3.12-nodejs24-bookworm
+image: nikolaik/python-nodejs:python3.12-nodejs24-bookworm@sha256:4d3611e0442b2a86e20d16dbae0b054dbf568f27629c45b60eb10c23e488bc4b
 
 pipelines:
   custom:

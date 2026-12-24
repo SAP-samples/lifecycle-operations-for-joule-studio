@@ -96,7 +96,7 @@ Optionally, set the following values under **Settings > Secrets and variables > 
 
 | Variable | Description |
 |---|---|
-| `TARGET_SYSTEMS` | JSON object mapping system type to system ID for multi-system landscapes. Ignore for single-system tenants. |
+| `TARGET_SYSTEMS` | JSON object mapping system type to system ID for multi-system landscapes. Ignore for single-system tenants.|
 
 Variables can be set at either the **repository** or **organization** level.
 
@@ -127,7 +127,7 @@ Connect your solution from Joule Studio to the repository you just created, then
 ```
 
 > **Reference:** A reference copy of the pipeline configuration is maintained in an external repository:
-> `https://github.com/SAP-samples/lifecycle-operations-for-joule-studio/tree/main/azure`
+> `https://github.com/SAP-samples/lifecycle-operations-for-joule-studio/tree/main/github`
 
 ---
 
